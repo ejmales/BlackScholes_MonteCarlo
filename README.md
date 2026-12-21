@@ -3,7 +3,7 @@
 Prices European call options with both the Black-Scholes formula and a Monte Carlo simulation.
 
 The Monte Carlo pricer simulates the stock's price at expiry using geometric Brownian motion, averages the discounted payoffs, and reports a standard error. The project shows the estimate converging to the Black-Scholes value, with the error falling like 1/√N, and uses a real stock's price, strike and implied volatility from the S&P 500 as inputs. The Black-Scholes model assumes constant volatility, log-normal prices, and no dividends paid out. In reality, the market does not work this way. Volatility isn't constant, 'fat tails' are much more common than predicted, and trading isn't frictionless.
-
+ 
 **Using:** Python, NumPy, SciPy, Matplotlib, yfinance
 ## Main code
 bsm.ipynb is the simplest, original version. It starts by using the Black-Scholes closed form formula with user-input values for Spot Price ('\$'), Strike Price ('\$'), Risk-free Interest rate, Time until expiry (years), Volatility to calculate an appropriate call option price. \
