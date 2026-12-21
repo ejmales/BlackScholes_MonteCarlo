@@ -8,8 +8,19 @@ The Monte Carlo pricer simulates the stock's price at expiry using geometric Bro
 
 bsm.ipynb is the simplest, original version. It starts by using the Black-Scholes closed form formula with user-input values for Spot Price ('\$'), Strike Price ('\$'), Risk-free Interest rate, Time until expiry (years), Volatility to calculate an appropriate call option price. \
 <img src="bsmeq.png" width="400"> \
-It then takes the same inputs as before, as well as an N value (number of simulated paths). The Monte-Carlo simulation then converges onto the Black-Scholes price.
-
+It then takes the same inputs as before, as well as an N value (number of simulated paths), for the Monte-Carlo simulation, which then converges onto the Black-Scholes price as shown below.\
+<table>
+  <tr>
+    <td align="center">
+      <img src="mcconverge.png" width="400"><br>
+      <em>The Monte-Carlo running mean converging on the Black-Scholes price</em>
+    </td>
+    <td align="center">
+      <img src="mcmany.png" width="400"><br>
+      <em>Several runs of the Monte-Carlo simulation, all converging</em>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
