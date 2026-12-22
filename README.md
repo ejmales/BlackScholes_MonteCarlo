@@ -46,7 +46,7 @@ def mc_call(S,K,r,t,sig,N)
 ...
 mc_call(100,105,0.05,1,0.2,100000)
 ```
-The error from the original code averaged around 0.042, whereas when using antithetic variates, it averaged around 0.023. This is important, as the error with the Monte-Carlo simulation falls like 1/√N, which means that 10x as many simulations are required for just an extra decimal point of precision.\
+The error from the original code averaged around 0.042, whereas when using antithetic variates, it averaged around 0.023. This is important, as the error with the Monte-Carlo simulation falls like 1/√N, which means that 10x as many simulations are required for just an extra decimal point of precision. Therefore, any reduction to the error is useful.\
 <img src="mcantithetic.png" width="400"> \
 
 ## Using real market data
