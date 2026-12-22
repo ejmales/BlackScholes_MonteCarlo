@@ -6,7 +6,7 @@ The Monte Carlo pricer simulates the stock's price at expiry using geometric Bro
  
 **Using:** Python, NumPy, SciPy, Matplotlib, yfinance
 ## Main code
-bsm.ipynb is the simplest, original version. It starts by using the Black-Scholes closed form formula with user-input values for Spot Price ('\$'), Strike Price ('\$'), Risk-free Interest rate, Time until expiry (years), Volatility to calculate an appropriate call option price. \
+MonteCarlo.ipynb is the simplest, original version. It starts by using the Black-Scholes closed form formula with user-input values for Spot Price ('\$'), Strike Price ('\$'), Risk-free Interest rate, Time until expiry (years), Volatility to calculate an appropriate call option price. \
 <img src="bsmeq.png" width="400"> \
 It then takes the same inputs as before, as well as an N value (number of simulated paths), for the Monte-Carlo simulation, which then converges onto the Black-Scholes price as shown below.
 <table>
@@ -26,9 +26,9 @@ It then takes the same inputs as before, as well as an N value (number of simula
   </tr>
 </table>
 
-bsmgraph.ipynb makes the second image above. same code.
+MC_paths.ipynb makes the second image above. same code.
 ## Antithetic variables
-bsmantithetic.ipynb uses antithetic variates (-Z as well as Z) to reduce the amount of error. 
+MC_antithetic.ipynb uses antithetic variates (-Z as well as Z) to reduce the amount of error. 
 ``` bash
 ST1=S*np.exp(t*(r-(sig**2)*0.5)+sig*(t**0.5)*Z)
 ST2=S*np.exp(t*(r-(sig**2)*0.5)+sig*(t**0.5)*-Z) #monte carlo eq based off geometric brownian motion
@@ -51,7 +51,7 @@ The error from the original code averaged around 0.042, whereas when using antit
 
 ## Using real market data
 
-Finally, realdata.ipynb takes inputs of Expiration date, Risk-free Interest rate, and N (number of simulated paths), and indexes the S&P 500 call options for that expiration date, using yfinance. The code then calculates an option price as before.
+Finally, MC_market.ipynb takes inputs of Expiration date, Risk-free Interest rate, and N (number of simulated paths), and indexes the S&P 500 call options for that expiration date, using yfinance. The code then calculates an option price as before.
 <table>
   <tr>
     <td align="center">
